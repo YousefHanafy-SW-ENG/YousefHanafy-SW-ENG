@@ -1,86 +1,23 @@
-<h1 align="center">Hi 👋, I'm Yousef Hanafy</h1>
-<h3 align="center">Senior Software Engineer</h3>
+# Hi, I'm Yousef Hanafy 👋
 
-- Software Engineer shipping robust apps with Flutter and iOS Native, while also handling backend development with Node.js. When I'm not writing code for my day job, I'm building my own SaaS and breaking down tech topics on YouTube.
-     
-- 📫 How to reach me **yousef.hanafy@gmail.com**
+**Software Engineer building software products.** I work at Tayf in Egypt. I build and ship mobile apps with Flutter and native iOS, and the Node.js backends behind them.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/yousef-hanafy-sw-eng/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/yousef-hanafy-b7a1821b3" height="30" width="40" /></a>  
-<a href="https://x.com/yousefHanafyyy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="yousef_hanafy4" height="30" width="40" /></a>
+Outside my day job, I'm building my own SaaS and breaking down tech topics on YouTube.
 
-# Samples from my projects
-### Soil Spaces
+[LinkedIn](https://www.linkedin.com/in/yousef-hanafy-sw-eng/) · [X](https://x.com/yousefHanafyyy) · [Email](mailto:yousef.hanafy@gmail.com)
 
-Soil Spaces is a workspace app designed for freelancers and remote teams to easily book offices, order coffee, join events, and manage memberships. It blends convenience, community, and flexibility into one seamless platform.
+## Tech
 
+**Mobile:** Flutter, Dart, native iOS<br>
+**Backend:** Node.js, JavaScript
 
-[![appStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/1985edea-08f2-4765-b6b8-6d6c9a52d2c5)](https://apps.apple.com/eg/app/soil-spaces/id6746746526)
-[![playStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/11cb6d44-934c-4865-94c1-601a01a9b135)](https://play.google.com/store/apps/details?id=com.soil.spaces) 
+## Apps I've worked on
 
-<hr>
-
-### Koala
-
-Koala is a parenting app that helps you track your child’s growth, capture milestones, and connect with a supportive community. It offers smart tools for monitoring development and sharing moments with other parents along the journey.
-
-
-[![appStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/1985edea-08f2-4765-b6b8-6d6c9a52d2c5)](https://apps.apple.com/eg/app/koala/id6745189505)
-[![playStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/11cb6d44-934c-4865-94c1-601a01a9b135)](https://play.google.com/store/apps/details?id=com.digifly.koala&pcampaignid=web_share) 
-
-<hr>
-
-### Mega Top 
-
-Mega Top is a tech shopping app offering the latest gadgets from phones to laptops at competitive prices. Browse, compare, and shop with ease, all in one convenient platform.
-
-
-
-[![appStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/1985edea-08f2-4765-b6b8-6d6c9a52d2c5)](https://apps.apple.com/eg/app/megatop/id6714483744)
-[![playStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/11cb6d44-934c-4865-94c1-601a01a9b135)](https://play.google.com/store/apps/details?id=com.megaTop.mega_top_mobile&pcampaignid=web_share) 
-
-<hr>
-
-### Volunteers Life Makers
-
-Volunteers Life Makers is a humanitarian app that connects users with charitable projects and volunteer opportunities. It makes it easy to participate in initiatives that support and uplift communities in need.
-
-
-[![appStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/1985edea-08f2-4765-b6b8-6d6c9a52d2c5)](https://apps.apple.com/eg/app/life-makers/id6473867192)
-[![playStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/11cb6d44-934c-4865-94c1-601a01a9b135)](https://play.google.com/store/apps/details?id=com.digifly.lifemakers) 
-
-<hr>
-  
-### Road App 
-
-Road App connects car owners with trusted repair shops and service providers for fast, reliable help. Users can get quotes, schedule services, and read reviews, while vendors manage bookings and grow their business all through one streamlined platform.
-
-
-[![appStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/1985edea-08f2-4765-b6b8-6d6c9a52d2c5)](https://apps.apple.com/eg/app/road-app/id6740161753)
-[![playStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/11cb6d44-934c-4865-94c1-601a01a9b135)](https://play.google.com/store/apps/details?id=com.digifly.roadapp&pcampaignid=web_share)
-
-<hr>
-
-### Laam for Parents
-
-A dedicated app for parents to easily track their child's attendance, behavior, and academic schedules in real-time. It offers instant notifications and a simple interface to effortlessly strengthen the partnership between home and school.
-
-
-[![appStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/1985edea-08f2-4765-b6b8-6d6c9a52d2c5)](https://apps.apple.com/us/app/%D9%84%D8%A7%D9%85-%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A7%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%B1/id6758572469)
-[![playStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/11cb6d44-934c-4865-94c1-601a01a9b135)](https://play.google.com/store/apps/details?id=com.laam.parents&pcampaignid=web_share)
-
-<hr>
-
-### Laam for Administrators and Teachers
-
-A comprehensive app for teachers and administrators to securely manage daily school operations, attendance, and schedules in one place. It offers a user-friendly experience to efficiently handle tasks and performance evaluations directly from your mobile device.
-
-
-[![appStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/1985edea-08f2-4765-b6b8-6d6c9a52d2c5)](https://apps.apple.com/us/app/%D9%84%D8%A7%D9%85-%D9%84%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A%D9%86/id6757395525)
-[![playStoreIcon](https://github.com/YousefHanafy-SW-ENG/YousefHanafy-SW-ENG/assets/74376063/11cb6d44-934c-4865-94c1-601a01a9b135)](https://play.google.com/store/apps/details?id=com.laam.school&pcampaignid=web_share)
-
-<hr>
-
-
-
+| App | What it does | Download |
+| --- | --- | --- |
+| **Soil Spaces** | Book offices, order coffee, join events and manage workspace memberships | [App Store](https://apps.apple.com/eg/app/soil-spaces/id6746746526) · [Google Play](https://play.google.com/store/apps/details?id=com.soil.spaces) |
+| **Laam for Parents** | Follow a child's attendance, behavior and class schedule in real time | [App Store](https://apps.apple.com/us/app/id6758572469) · [Google Play](https://play.google.com/store/apps/details?id=com.laam.parents) |
+| **Laam for Administrators and Teachers** | Manage school attendance, schedules and performance evaluations | [App Store](https://apps.apple.com/us/app/id6757395525) · [Google Play](https://play.google.com/store/apps/details?id=com.laam.school) |
+| **Koala** | Track a child's growth and milestones, and connect with other parents | [App Store](https://apps.apple.com/eg/app/koala/id6745189505) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.koala) |
+| **Road App** | Get quotes and book services from car repair shops | [App Store](https://apps.apple.com/eg/app/road-app/id6740161753) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.roadapp) |
+| **Volunteers Life Makers** | Find charitable projects and volunteer opportunities | [App Store](https://apps.apple.com/eg/app/life-makers/id6473867192) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.lifemakers) |
