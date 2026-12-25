@@ -1,10 +1,10 @@
-# Hi, I'm Yousef Hanafy 👋
+<h1 align="center"><img src="assets/header.svg" alt="Yousef Hanafy, Senior Software Engineer" width="100%"></h1>
 
 **Senior Software Engineer shipping software products used by thousands of users.** I take products from idea to launch and keep improving them once they are in people's hands. My work helps people get things done through simpler, smoother user experiences.
 
 Outside my day job, I'm building my own software products and contributing to open source ones.
 
-[LinkedIn](https://www.linkedin.com/in/yousef-hanafy-sw-eng/) · [X](https://x.com/yousefHanafyyy) · [Email](mailto:yousef.hanafy@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yousef-hanafy-sw-eng/) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yousefHanafyyy) [![Email](https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yousef.hanafy@gmail.com)
 
 ## Tech
 
@@ -12,11 +12,47 @@ Outside my day job, I'm building my own software products and contributing to op
 
 ## Apps I've worked on
 
-| App | What it does | Download |
-| --- | --- | --- |
-| **Soil Spaces** | Book offices, order coffee, join events and manage workspace memberships | [App Store](https://apps.apple.com/eg/app/soil-spaces/id6746746526) · [Google Play](https://play.google.com/store/apps/details?id=com.soil.spaces) |
-| **Laam for Parents** | Follow a child's attendance, behavior and class schedule in real time | [App Store](https://apps.apple.com/us/app/id6758572469) · [Google Play](https://play.google.com/store/apps/details?id=com.laam.parents) |
-| **Laam for Administrators and Teachers** | Manage school attendance, schedules and performance evaluations | [App Store](https://apps.apple.com/us/app/id6757395525) · [Google Play](https://play.google.com/store/apps/details?id=com.laam.school) |
-| **Koala** | Track a child's growth and milestones, and connect with other parents | [App Store](https://apps.apple.com/eg/app/koala/id6745189505) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.koala) |
-| **Road App** | Get quotes and book services from car repair shops | [App Store](https://apps.apple.com/eg/app/road-app/id6740161753) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.roadapp) |
-| **Volunteers Life Makers** | Find charitable projects and volunteer opportunities | [App Store](https://apps.apple.com/eg/app/life-makers/id6473867192) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.lifemakers) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/apps/soil-spaces.png" alt="" width="72" height="72"><br>
+<b>Soil Spaces</b><br>
+Book offices, order coffee, join events and manage workspace memberships<br><br>
+<a href="https://apps.apple.com/eg/app/soil-spaces/id6746746526">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.soil.spaces">Google Play</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/apps/laam-parents.png" alt="" width="72" height="72"><br>
+<b>Laam for Parents</b><br>
+Follow a child's attendance, behavior and class schedule in real time<br><br>
+<a href="https://apps.apple.com/us/app/id6758572469">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.laam.parents">Google Play</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/apps/laam-school.png" alt="" width="72" height="72"><br>
+<b>Laam for Administrators and Teachers</b><br>
+Manage school attendance, schedules and performance evaluations<br><br>
+<a href="https://apps.apple.com/us/app/id6757395525">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.laam.school">Google Play</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/apps/koala.png" alt="" width="72" height="72"><br>
+<b>Koala</b><br>
+Track a child's growth and milestones, and connect with other parents<br><br>
+<a href="https://apps.apple.com/eg/app/koala/id6745189505">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.digifly.koala">Google Play</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/apps/road-app.png" alt="" width="72" height="72"><br>
+<b>Road App</b><br>
+Get quotes and book services from car repair shops<br><br>
+<a href="https://apps.apple.com/eg/app/road-app/id6740161753">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.digifly.roadapp">Google Play</a>
+</td>
+<td width="50%" valign="top">
+<img src="assets/apps/life-makers.png" alt="" width="72" height="72"><br>
+<b>Volunteers Life Makers</b><br>
+Find charitable projects and volunteer opportunities<br><br>
+<a href="https://apps.apple.com/eg/app/life-makers/id6473867192">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.digifly.lifemakers">Google Play</a>
+</td>
+</tr>
+</table>
