@@ -1,6 +1,6 @@
 # Hi, I'm Yousef Hanafy 👋
 
-**Software Engineer shipping software products used by thousands of users.** I take products from idea to launch and keep improving them once they are in people's hands. My work helps people book workspaces, volunteer for causes they care about, and stay close to their kids' school life.
+**Software Engineer shipping software products used by thousands of users.** I take products from idea to launch and keep improving them once they are in people's hands. My work helps people get things done through simpler, smoother user experiences.
 
 Outside my day job, I'm building my own SaaS and breaking down tech topics on YouTube.
 
