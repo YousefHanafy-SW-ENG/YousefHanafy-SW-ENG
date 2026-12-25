@@ -1,6 +1,6 @@
 # Hi, I'm Yousef Hanafy 👋
 
-**Software Engineer building software products.** I work at Tayf in Egypt. I build and ship mobile apps with Flutter and native iOS, and the Node.js backends behind them.
+**Software Engineer shipping software products used by thousands of users.** I work at Tayf in Egypt. I build and ship mobile apps with Flutter and native iOS, and the Node.js backends behind them.
 
 Outside my day job, I'm building my own SaaS and breaking down tech topics on YouTube.
 
