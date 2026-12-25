@@ -20,3 +20,10 @@ Outside my day job, I'm building my own software products and contributing to op
 | **Koala** | Track a child's growth and milestones, and connect with other parents | [App Store](https://apps.apple.com/eg/app/koala/id6745189505) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.koala) |
 | **Road App** | Get quotes and book services from car repair shops | [App Store](https://apps.apple.com/eg/app/road-app/id6740161753) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.roadapp) |
 | **Volunteers Life Makers** | Find charitable projects and volunteer opportunities | [App Store](https://apps.apple.com/eg/app/life-makers/id6473867192) · [Google Play](https://play.google.com/store/apps/details?id=com.digifly.lifemakers) |
+
+## My contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions-light.svg" alt="Animated graph of my GitHub contributions over the last year" width="100%">
+</picture>
