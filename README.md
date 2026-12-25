@@ -2,7 +2,7 @@
 
 **Software Engineer shipping software products used by thousands of users.** I take products from idea to launch and keep improving them once they are in people's hands. My work helps people get things done through simpler, smoother user experiences.
 
-Outside my day job, I'm building my own software products.
+Outside my day job, I'm building my own software products and contributing to open source ones.
 
 [LinkedIn](https://www.linkedin.com/in/yousef-hanafy-sw-eng/) · [X](https://x.com/yousefHanafyyy) · [Email](mailto:yousef.hanafy@gmail.com)
 
