@@ -60,6 +60,16 @@ Find charitable projects and volunteer opportunities<br><br>
 ## My contributions
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="Contribution stats: total contributions, current streak, longest streak and busiest day" width="100%">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
   <img src="assets/contributions-light.svg" alt="Animated graph of my GitHub contributions over the last year" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img src="assets/skyline-light.svg" alt="3D skyline of my GitHub contributions over the last year" width="100%">
 </picture>
