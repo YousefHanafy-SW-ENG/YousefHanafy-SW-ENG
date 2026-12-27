@@ -41,6 +41,36 @@ const QUERY = `query($login: String!) {
   }
 }`
 
+async function graphql(query, variables) {
+  const res = await fetch('https://api.github.com/graphql', {
+    method: 'POST',
+    headers: { Authorization: `bearer ${TOKEN}`, 'Content-Type': 'application/json', 'User-Agent': 'profile-contributions' },
+    body: JSON.stringify({ query, variables }),
+  })
+  const body = await res.json()
+  if (!res.ok || body.errors) throw new Error(JSON.stringify(body.errors ?? body))
+  return body.data
+}
+
+async function fetchAllTime() {
+  const { user } = await graphql('query($login: String!) { user(login: $login) { createdAt } }', { login: LOGIN })
+  const firstYear = Number(user.createdAt.slice(0, 4))
+  const thisYear = new Date().getUTCFullYear()
+  let total = 0
+
+  for (let year = firstYear; year <= thisYear; year++) {
+    const data = await graphql(
+      `query($login: String!, $from: DateTime!, $to: DateTime!) {
+        user(login: $login) { contributionsCollection(from: $from, to: $to) { contributionCalendar { totalContributions } } }
+      }`,
+      { login: LOGIN, from: `${year}-01-01T00:00:00Z`, to: `${year}-12-31T23:59:59Z` },
+    )
+    total += data.user.contributionsCollection.contributionCalendar.totalContributions
+  }
+
+  return { total, since: firstYear }
+}
+
 async function fetchCalendar() {
   if (!TOKEN) throw new Error('GITHUB_TOKEN is not set')
 
@@ -195,11 +225,11 @@ function graphSvg({ total, weeks }, theme, firstDate, lastDate) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${fmt(total)} GitHub contributions in the last year"><style>${css}</style>${title}${subtitle}${months.join('')}${dayLabels.join('')}${rects.join('')}${dot}${legend.join('')}${footnote}</svg>`
 }
 
-function statsSvg(total, s, theme, width) {
+function statsSvg(total, allTime, s, theme, width) {
   const t = THEMES[theme]
   const gap = 12
   const cards = [
-    { label: 'Total contributions', value: fmt(total), note: `${s.activeDays} active days` },
+    { label: `Total contributions since ${allTime.since}`, value: fmt(allTime.total), note: `${fmt(total)} in the last year · ${s.activeDays} active days` },
     { label: 'Current streak', value: `${s.current.length} day${s.current.length === 1 ? '' : 's'}`, note: range(s.current.from, s.current.to) },
     { label: 'Longest streak', value: `${s.longest.length} day${s.longest.length === 1 ? '' : 's'}`, note: range(s.longest.from, s.longest.to) },
     { label: 'Busiest day', value: fmt(s.best.count), note: `${shortDate(s.best.date)} · most on ${WEEKDAYS[s.busiestWeekday]}s` },
@@ -219,7 +249,7 @@ function statsSvg(total, s, theme, width) {
     })
     .join('')
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="Contribution stats: ${fmt(total)} total, current streak ${s.current.length} days, longest streak ${s.longest.length} days"><style>text{font-family:${FONT}}</style>${body}</svg>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="Contribution stats: ${fmt(allTime.total)} total since ${allTime.since}, current streak ${s.current.length} days, longest streak ${s.longest.length} days"><style>text{font-family:${FONT}}</style>${body}</svg>`
 }
 
 function shade(hex, factor) {
@@ -267,6 +297,7 @@ function skylineSvg({ total, weeks }, theme, width) {
 }
 
 const calendar = await fetchCalendar()
+const allTime = await fetchAllTime()
 const days = calendar.weeks.flat()
 const summary = stats(days)
 const firstDate = days[0].date
@@ -277,8 +308,8 @@ for (const theme of Object.keys(THEMES)) {
   const graph = graphSvg(calendar, theme, firstDate, lastDate)
   const graphWidth = Number(/width="(\d+)"/.exec(graph)[1])
   await writeFile(new URL(`contributions-${theme}.svg`, OUT), graph)
-  await writeFile(new URL(`stats-${theme}.svg`, OUT), statsSvg(calendar.total, summary, theme, graphWidth))
+  await writeFile(new URL(`stats-${theme}.svg`, OUT), statsSvg(calendar.total, allTime, summary, theme, graphWidth))
   await writeFile(new URL(`skyline-${theme}.svg`, OUT), skylineSvg(calendar, theme, graphWidth))
 }
 
-console.log(`${calendar.total} contributions, current streak ${summary.current.length}, longest ${summary.longest.length}`)
+console.log(`${allTime.total} all time, ${calendar.total} in the last year, current streak ${summary.current.length}, longest ${summary.longest.length}`)
